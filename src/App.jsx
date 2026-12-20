@@ -1,3 +1,10 @@
+import { useEffect, useState } from "react";
+import Header from "./components/Header";
+import Ringkasan from "./components/Ringkasan";
+import FormTambah from "./components/FormTambah";
+import DaftarSerial from "./components/DaftarSerial";
+import { ambilSemuaSerial, tambahSerial } from "./api/serialApi.js";
+
 function App() {
   const [daftarSerial, setDaftarSerial] = useState([]);
   const [memuat, setMemuat] = useState(true);
